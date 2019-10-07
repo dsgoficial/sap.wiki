@@ -13,15 +13,3 @@
 [[Integração com FME Manager|Integração FME Manager]]
 
 [[Documentação da API|Documentação da API HTTP]]
-
-[[Integração com DSGTools|Integração DSGTools]]
-
-[[Monitoramento da Produção|Monitoramento Produção]]
-
-[[Geração de metadados|Geração Metadados]]
-
-[[Criação de Questionários|Criação Questionários]]
-
-[[Integração com DSGDocs|Integração DSGDocs]]
-
-[[Simulação da Produção|Simulação Produção]]
