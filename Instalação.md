@@ -19,6 +19,14 @@ Em seguida, rodar o comando:
 
 `sudo apt-get install nodejs`
 
+Nas distribuições baseadas em CentOS, o repositório para versões 7 e 8 não possuem a versão adequada. De forma similar, os comandos necessários são:
+
+`sudo yum install curl`
+
+`curl -sL https://rpm.nodesource.com/setup_10.x | sudo bash -`
+
+`sudo yum install nodejs`
+
 # Instalação do Serviço do SAP
 
 É necessário que exista um banco de dados PostgreSQL instalado. Não necessariamente precisa ser na mesma máquina que o serviço do SAP, porém deve ser possível ter o acesso via rede. O serviço foi testado nas versões 9.5, 9.6 e 10.6.
