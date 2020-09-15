@@ -101,3 +101,16 @@ O usuário não consegue criar feições fora de sua área de trabalho.
 ## Aviso para salvar
 
 A cada 5 minutos, caso alguma camada tenha feições não salvas aparecerá um aviso relembrando o usuário de salvar.
+
+---
+
+INSERT INTO dominio.tipo_problema (code, nome) VALUES
+(1, 'Insumo não é suficiente para execução da atividade'),
+(2, 'Problema em etapa anterior, necessita ser refeita'),
+(3, 'Erro durante execução da atividade atual'),
+(4, 'Problema em unidade de trabalho vizinha'),
+(5, 'Grande quantidade de objetos na unidade de trabalho, necessita ser dividida'),
+(6, 'Problema nas rotinas'),
+(99, 'Outros');
+
+alteraçao do fluxo

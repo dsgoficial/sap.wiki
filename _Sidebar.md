@@ -6,10 +6,4 @@
 
 [[Uso do plugin Ferramentas de Produção|Uso do plugin Ferramentas de Produção]]
 
-[[Personalização do Projeto QGIS|Personalização do Projeto QGIS]]
-
-[[Automatização da configuração|Automatização da configuração]]
-
-[[Integração com FME Manager|Integração FME Manager]]
-
-[[Documentação da API|Documentação da API HTTP]]
+[[Uso do plugin Ferramentas de Gerência|Uso do plugin Ferramentas de Gerência]]
