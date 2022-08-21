@@ -1,11 +1,13 @@
 # Instalação do NodeJS
 
-O serviço do SAP foi testado no NodeJS versão 10.14. Instalar esta versão, ou versão LTS superior.
+O serviço do SAP foi testado no NodeJS versão 16.15. Instalar esta versão, ou versão LTS superior.
 É necessário o NodeJS, e o NPM (https://www.npmjs.com/), normalmente instalados juntos.
 
 ## Windows
 
 Basta realizar o download do instalador no site https://nodejs.org/en/
+
+Caso haja dúvida se já possui node e o npm instalados, é possível verificar se já possui npm instalado digitando `node -v` e `npm-v` no terminal. Se possuir o comando irá retornar v<version>, por exemplo "v16.15.1". (Deve ser igual ou superior 16.15)
 
 ## Linux
 
@@ -62,7 +64,7 @@ Os operadores deverão utilizar o plugin [Ferramentas de Produção](https://git
 
 Para habilitar o download de insumos em ambientes linux, instalar os seguintes pacotes: smbc, python-smbc e python3-smbc.
 
-O plugin habilita um único botão no QGIS, que ao usuário clicar abre a tela do login. Basta o usuário preencher o endereço do serviço do SAP, seu usuário e senha do banco de dados PostgreSQL.
+O plugin adiciona um botão no QGIS, que ao usuário clicar abre a tela do login. Basta o usuário preencher o endereço do serviço do SAP, seu usuário e senha do Serviço de Autenticação.
 
 ## Ferramentas de Gerência
 
