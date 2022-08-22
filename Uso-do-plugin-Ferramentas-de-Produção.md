@@ -61,6 +61,10 @@ Caso tenha um problema na atividade o usuário pode utilizar `Reportar problema`
 
 # Outras funcionalidades
 
+## Bloqueio de edição fora da moldura
+
+O Ferramenta de Produção não permite a edição de feições fora da moldura.
+
 ## Aviso para salvar
 
 A cada 5 minutos, caso alguma camada tenha feições não salvas aparecerá um aviso relembrando o usuário de salvar.
