@@ -1,38 +1,43 @@
 # Criação da Estrutura do Projeto
 
-O primeiro passo é a criação da estrutura do projeto seguindo os seguintes passos:
-1. Adicionar um novo projeto na camada _projeto_.
-2. Para cada tipo de produto que será gerado no projeto deve ser criada uma _linha_producao_.
-3. Criação dos produtos associados com a linha de produção na camada _produto_.
-4. Associar fases de forma ordenada a linha de produção criado utilizando a camada _fase_.
-5. Adicionar subfases a cada fase associada a linha de produção utilizando a camada _subfase_. Subfases devem ser ordenadas dentro de uma fase.
-6. Associar etapas as subfases criadas utilizando a camada _etapa_. Etapas devem ser ordenadas dentro de uma subfase.
-7. Definir restrições entre as etapas criadas. As restrições devem ser entre etapas de uma mesma subfase. Atentar para cadastrar etapas que ocorrem primeiro em _etapa id anterior_.
+O primeiro passo é a criação da estrutura do projeto seguindo os seguintes passos:(OK)
+1. Adicionar um novo projeto na camada _projeto_.(OK)
+2. Adicionar um novo _lote_ atrelado a _linha_produção_, _projeto_ e _escala_. Um lote é um conjunto de produtos homogêneos que terão um mesmo modo de produção, e *não* deve conter produtos deferentes (mistura dados veotirias com cartas topos ou ou cartas topo e cartas orto, ou ainda escala diferentes).(OK)
+3. Criar os _produtos_ associando o _tipo_produto_ e o _lote_. Os produtos são criado com base nos equadramentos SCN ou especiais dos produtos a serem entregues.(OK)
+4. Criar etapas com base no _tipo_etapa_ associando as subfases existentes utilizando a camada _etapa_. Etapas devem ser ordenadas dentro de uma subfase. Quando houver etapa do tipo _execução_ a mesma deve ser a primeira na ordem da subfase.(OK)
+5. Definir restrições entre as etapas criadas. As restrições podem ser entre etapas de uma mesma subfase, ou entre subfases distintas. Atentar para cadastrar etapas que ocorrem primeiro em _etapa_anterior_id_.(OK)
+
 
 # Criação das Unidades de Trabalho
 
-Devem ser criadas as unidades de trabalho e suas atividades seguindo os seguintes passos:
-1. Definir banco de dados de produção na camada _banco_dados_.
-2. Definir os lotes de produção na camada _lote_.
-3. Criação das unidades de trabalho na cada _unidade_trabalho_.
-4. Para cada unidade de trabalho devem ser definidas quais etapas serão executadas utilizando a camada atividade.
+Devem ser criadas as unidades de trabalho e suas atividades seguindo os seguintes passos:(OK)
+1. Definir quais serão os blocos a serem urilizados na produção dos dados e cadastrar na camada _bloco_.(OK)
+2. Definir banco de dados de produção na camada _dado_producao_, no padrão ip.do.servidor.dados:porta/nome_do_banco:. Ex. 10.100.11.101:5432/nome_do_banco.(OK)
+3. Criar as unidades de trabalho na camada _unidade_trabalho_, associando a subfase, lote, bloco, e dado de produção. O campo _observacao_ pode ser prenchido e essa informação será apresentada para o operador quando receber  qualquer etapa/atividade que seja associada aquela _unidade_trabalho_. Em geral a _observacao_ de _unidade_trabalho_ é mais associada a região do enquadramento da unidade de trabalho.(OK)
+4. Para cada unidade de trabalho devem ser definidas quais etapas serão executadas utilizando a camada _atividade_. Ao criar as atividades somente serão preenchidos os campos _etapa_id_, _unidade_trabalho_id_ e _tipo_situacao_id_, deixando os demais null (_usuario_id_, _data_inicio_ e _data_fim_). O campo _observacao_ pode ser prenchido e essa informação será apresentada para o operador quando receber a atividade para trabalho. Em geral a _observacao_ de _atividade_ é mais voltada ao tipo de trabalho que deve ser executado pelo operador.(OK)
 
 O passo 3 e 4 podem ser feitos em lote conforme é descrito em [[Automatização da configuração|Automatização da configuração]].
 
 # Associação de Insumos
 
-Insumos podem ser associados a unidades de trabalho seguindo os seguintes passos:
-1. Criar os grupos de insumo que podem existir utilizando a camada _grupo_insumo_.
-2. Criar os insumos utilizando a camada _insumo_ (deve ser associado _grupo_insumo_ e _tipo_insumo_).
-3. Associar os insumos as unidades de trabalho utilizando a camada _insumo_unidade_trabalho_.
+Insumos podem ser associados a unidades de trabalho seguindo os seguintes passos:(OK)
+1. Criar os grupos de insumo, utilizando a camada _grupo_insumo_. A função principal do grupo insumo é facilitar a associação dos insumos às unidade de trabalho.(OK)
+2. Criar os insumos utilizando a camada _insumo_ (deve ser associado _grupo_insumo_ e _tipo_insumo_).(OK)
+3. Associar os insumos as unidades de trabalho utilizando a camada _insumo_unidade_trabalho_.(OK)
 
 Os passos 2 e 3 podem ser feitos em lote conforme é descrito em [[Automatização da configuração|Automatização da configuração]].
 
+# Criação do Perfil de Produção
+
+O perfil de produção pode ser definido utilizando os seguintes passos:(OK)
+1. Criar o perfil de produção associando um nome ao mesmo na camada _perfil_prodcao_(OK)
+2. Após importar os usuários é necessário associar os mesmos ao perfil de produção utilizando a camada _perfil_producao_operador_.(OK)
 # Criação dos Usuários
 
-Os usuários que irão participar da produção podem ser cadastrados seguindo os seguintes passos:
-1. Criar o usuário na camada _usuario_. É necessário que os usuários tenham login já criado no banco de dados PostgreSQL que será feita a aquisição da geoinformação.
-2. Associar um perfil do sistema ao usuário caso necessário utilizando a camada _usuario_perfil_sistema_. **(opcional)**
+A configuração de usuários pode ser definida utilizando os seguintes passos:(OK)
+1. Os usuários não são criados no SAP. Os mesmos devem ser importados do serviço de autentcação a partir do plugin _ferramentas_de_gerencia_. Não há a possibilidade de criar os usuários diretamente no SAP.(OK)
+2. definir quais etapas cada perfil pode executar e definir a prioridade dentro de cada perfil, utilizando a camada _perfil_producao_etapa_.(OK)
+3. Após associar ao perfil de produção, é necessário associar os mesmos ao projeto, ordenando a prioridade dos projetos por operador, utilizando a camada _perfil_projeto_operador_.(OK)
 
 # Definição da Sequência de Execução
 
