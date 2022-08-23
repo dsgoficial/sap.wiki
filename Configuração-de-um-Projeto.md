@@ -13,7 +13,7 @@ O primeiro passo é a criação da estrutura do projeto seguindo os seguintes pa
 Devem ser criadas as unidades de trabalho e suas atividades seguindo os seguintes passos:(OK)
 1. Definir quais serão os blocos a serem urilizados na produção dos dados e cadastrar na camada _bloco_.(OK)
 2. Definir banco de dados de produção na camada _dado_producao_, no padrão ip.do.servidor.dados:porta/nome_do_banco:. Ex. 10.100.11.101:5432/nome_do_banco.(OK)
-3. Criar as unidades de trabalho na camada _unidade_trabalho_, associando a subfase, lote, bloco, e dado de produção. O campo _observacao_ pode ser prenchido e essa informação será apresentada para o operador quando receber  qualquer etapa/atividade que seja associada aquela _unidade_trabalho_. Em geral a _observacao_ de _unidade_trabalho_ é mais associada a região do enquadramento da unidade de trabalho.(OK)
+3. Criar as unidades de trabalho na camada _unidade_trabalho_, associando a subfase, lote, bloco, e dado de produção e definindo a prioridade de execução entre as unidades de mesma subfase. O campo _observacao_ pode ser prenchido e essa informação será apresentada para o operador quando receber  qualquer etapa/atividade que seja associada aquela _unidade_trabalho_. Em geral a _observacao_ de _unidade_trabalho_ é mais associada a região do enquadramento da unidade de trabalho.(OK)
 4. Para cada unidade de trabalho devem ser definidas quais etapas serão executadas utilizando a camada _atividade_. Ao criar as atividades somente serão preenchidos os campos _etapa_id_, _unidade_trabalho_id_ e _tipo_situacao_id_, deixando os demais null (_usuario_id_, _data_inicio_ e _data_fim_). O campo _observacao_ pode ser prenchido e essa informação será apresentada para o operador quando receber a atividade para trabalho. Em geral a _observacao_ de _atividade_ é mais voltada ao tipo de trabalho que deve ser executado pelo operador.(OK)
 
 O passo 3 e 4 podem ser feitos em lote conforme é descrito em [[Automatização da configuração|Automatização da configuração]].
@@ -32,6 +32,7 @@ Os passos 2 e 3 podem ser feitos em lote conforme é descrito em [[Automatizaç�
 O perfil de produção pode ser definido utilizando os seguintes passos:(OK)
 1. Criar o perfil de produção associando um nome ao mesmo na camada _perfil_prodcao_(OK)
 2. Após importar os usuários é necessário associar os mesmos ao perfil de produção utilizando a camada _perfil_producao_operador_.(OK)
+
 # Criação dos Usuários
 
 A configuração de usuários pode ser definida utilizando os seguintes passos:(OK)
@@ -41,12 +42,13 @@ A configuração de usuários pode ser definida utilizando os seguintes passos:(
 
 # Definição da Sequência de Execução
 
-A fila de execução pode ser definida utilizando os seguintes passos:
-1. Criação de um perfil de produção na camada _perfil_producao_.
-2. Associar as etapas de forma ordenada que farão parte do perfil de produção criado na camada _perfil_producao_etapa. 
-3. Associar um perfil de produção a um usuário utilizando a camada _perfil_producao_operador_.
+A fila de execução pode ser definida utilizando os seguintes passos:(OK)
+1. Alterar a ordem de prioridade de projetos, por usuários, na camada perfil_projeto_operador.(OK)
+2. Alterar a ordem de prioridade dos blocos na camada _bloco_. **Atenção**, alterações de bloco influenciam em todos os usuários.(OK)
+3. Alterar a ordem de prioridade das etapas de um perfil de produção na camada _perfil_producao_etapa_.**Atenção**, alterações de etapas influenciam em todos os usuários que tenham o mesmo perfil de produção.(OK)
+4. Alterar a ordem de prioridade das unidades de trabalho dentro uma mesma subfase na camada _unidade_trabalho_. **Atenção**, alterações de ordem de unidades de trabalho influenciam em todas as etapas que são asociadas a unidade de trabalho.(OK)
 
-Utilizar as camadas _fila_prioritaria_grupo_ e _fila_prioritaria_ para distribuição em casos especiais.
+As regras acima são ignoradas quando são usadas as camadas _fila_prioritaria_grupo_ e _fila_prioritaria_ para distribuição em casos especiais.
 
 # Configurações das Atividades
 
