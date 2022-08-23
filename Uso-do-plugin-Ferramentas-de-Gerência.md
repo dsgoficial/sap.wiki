@@ -14,3 +14,8 @@ Para ativar/desativar usuários e para definir administradores do SAP utilizar a
 
 Na aba `Criação de projeto` utilizar a função `Gerar projeto de acompanhamento`.
 
+## Carregando views de acompanhamento
+
+Na aba `Gerência de projeto` utilizar a função `Carregar camadas de acompanhamento`.
+
+Pode ser utilizada a opção _Projetos em andamento_ para restringir o carregamento a projetos em andamento.
