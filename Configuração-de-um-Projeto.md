@@ -45,7 +45,8 @@ A fila de execução pode ser definida utilizando os seguintes passos:
 3. Alterar a ordem de prioridade das etapas de um perfil de produção na camada _perfil_producao_etapa_.**Atenção**, alterações de etapas influenciam em todos os usuários que tenham o mesmo perfil de produção.
 4. Alterar a ordem de prioridade das unidades de trabalho dentro uma mesma subfase na camada _unidade_trabalho_. **Atenção**, alterações de ordem de unidades de trabalho influenciam em todas as etapas que são asociadas a unidade de trabalho.
 
-As regras acima são ignoradas quando são usadas as camadas _fila_prioritaria_grupo_ e _fila_prioritaria_ para distribuição em casos especiais.
+Obs.1: A fila é calculada no momento que o operador demanda nova atividade. Não existe fila pré-determinada para todo o SAP, elas dependem das configurações acima elencadas, e cada operador pode ter uma fila diferente. 
+Obs.2: As regras acima são ignoradas quando são usadas as camadas _fila_prioritaria_grupo_ e _fila_prioritaria_ para distribuição em casos especiais. A _fila_prioritaria_grupo_ libera as atividades com prioridade para operadores uma determinado _prefil_producao_. Já a _fila_prioritaria_ estabelece uma atividade com prioridade para um determinado operador específico.
 
 # Configurações das Subfases
 
