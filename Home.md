@@ -15,9 +15,9 @@ As vantagens são:
 - Integração com [Gerenciador do FME](https://github.com/1cgeo/gerenciador_fme)
 - Integração com [DSGTools](https://github.com/dsgoficial/DsgTools)
 
-Para acesso ao cliente QGIS verifique [Ferramentas de Produção](https://github.com/1cgeo/Ferramentas_Producao)
+Para acesso ao cliente QGIS verifique [Ferramentas de Produção](https://github.com/dsgoficial/Ferramentas_Producao)
 
-Para acesso ao cliente QGIS de Gerência verifique [Ferramentas de Gerência](https://github.com/1cgeo/Ferramentas_Gerencia)
+Para acesso ao cliente QGIS de Gerência verifique [Ferramentas de Gerência](https://github.com/dsgoficial/Ferramentas_Gerencia)
 
 # Seções
 
