@@ -29,8 +29,6 @@ O perfil de produção pode ser definido utilizando os seguintes passos:
 1. Criar o perfil de produção associando um nome ao mesmo na camada _perfil_producao_
 2. Associar etapas ao perfil de produção utilizando _perfil_producao_etapa_
 
-# Criação dos Usuários
-
 # Importação dos Usuários
 
 A configuração de usuários pode ser definida utilizando os seguintes passos:
