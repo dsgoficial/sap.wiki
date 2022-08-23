@@ -22,6 +22,8 @@ Pode ser utilizada a opção _Projetos em andamento_ para restringir o carregame
 
 ## Gera unidades de trabalho
 
+Na aba `Criação de projeto` utilizar a função `Gera unidades de trabalho`.
+
 Gera uma camada temporária para ser carregada como unidade de trabalho. Pode ser definido tamanho das unidades e sobreposição entre elas.
 Tais poligonos podem ser corrigidos manualmente conforme necessidade e posteriormente copiados para a camada de unidade de trabalho.
 
