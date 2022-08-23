@@ -15,8 +15,8 @@ Devem ser criadas as unidades de trabalho e suas atividades seguindo os seguinte
 3. Criar as unidades de trabalho na camada _unidade_trabalho_, associando a subfase, lote, bloco, dado de produção e definindo a prioridade de execução entre as unidades de mesma subfase. O campo _observacao_ pode ser prenchido e essa informação será apresentada para o operador quando receber  qualquer etapa/atividade que seja associada aquela _unidade_trabalho_. Em geral a _observacao_ de _unidade_trabalho_ é associada a região do enquadramento da unidade de trabalho.
 4. Para cada unidade de trabalho devem ser definidas quais etapas serão executadas utilizando a camada _atividade_. Ao criar as atividades somente serão preenchidos os campos _etapa_id_, _unidade_trabalho_id_ e _tipo_situacao_id_, deixando os demais null (_usuario_id_, _data_inicio_ e _data_fim_). O campo _observacao_ pode ser prenchido e essa informação será apresentada para o operador quando receber a atividade para trabalho. Em geral a _observacao_ de _atividade_ é mais voltada ao tipo de trabalho que deve ser executado pelo operador.
 
-Obs. Recomenda-se que as _unidade_trabalho_ não sejam poligonos muito complexos (muitos vértices), para evitar problemas com o filtro espacial que será criadoo ao distribuir a atividade.
-
+Obs.1: Recomenda-se que as _unidade_trabalho_ não sejam poligonos muito complexos (muitos vértices), para evitar problemas com o filtro espacial que será criadoo ao distribuir a atividade.
+Obs.2: É necessário que haja sobreposição entre as unidades de trabalho dentro de uma mesma subfase, de modo que as unidades de trabalho em execução bloqueiem as unidades de trabalho vizinhas para não serem executadas/revisadas enquanto um operador ainda pode alterar os vetores na região da ligação. As regiões vizinhas só serão distribuidas quando não houver nenhum vizinho sendo executado. Isso ocorre devido a configuração de _pre_requisito_subfase_ conter restrições do tipo "região em execução" da subfase com ela mesma.
 # Associação de Insumos
 
 Insumos podem ser associados a unidades de trabalho seguindo os seguintes passos:
