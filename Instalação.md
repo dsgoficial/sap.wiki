@@ -42,6 +42,8 @@ Realizar o download do repositório e extrair o conteúdo.
 
 Navegar até a pasta executar o comando `npm run install-all` para instalar as dependências. É necessário acesso a internet. Dependendo da rede pode ser necessário a configuração de proxy.
 
+Executar o comando `npm run build` para criação de uma build do cliente web.
+
 Executar o comando `npm run config` para configurar o serviço. Uma série de perguntas será feita e ao final o banco de dados PostgreSQL que persiste os dados do serviço e o arquivo de configuração serão criados. As seguintes perguntas serão feitas:
 
 1. Qual endereço de IP do banco de dados PostgreSQL?
