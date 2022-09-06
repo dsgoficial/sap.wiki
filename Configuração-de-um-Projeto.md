@@ -1,5 +1,7 @@
 # Criação da Estrutura do Projeto
 
+Antes de iniciar a configuração do projeto é importante ter o plugin [[Ferramentas de Gerência|Uso do plugin Ferramentas de Gerência]]. Nele pode ser utilizada a função `Gerar projeto de acompanhamento` para criar um projeto padrão do QGIS para configuração do SAP.
+
 O primeiro passo é a criação da estrutura do projeto seguindo os seguintes passos:
 1. Adicionar um novo projeto na camada _projeto_.
 2. Adicionar um novo _lote_ atrelado a _linha_produção_, _projeto_ e _denominador_escala_. Um lote é um conjunto homogêneo de produtos que terão um mesma linha de produção, e *não* deve conter produtos deferentes (mistura dados vetoriais com cartas topográficas ou ou cartas topográficas e cartas ortoimagens, ou ainda escala diferentes).
