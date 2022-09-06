@@ -68,4 +68,4 @@ Cada atividade a ser distribuída pode ser configurada da seguinte forma:
 
 # Camadas de Acompanhamento
 
-Carregar as camadas de acompanhamento criadas dinamicamente no schema _acompanhamento_.
+Carregar as camadas de acompanhamento criadas dinamicamente utilizando a função `Carregar camadas de acompanhamento` do Ferramentas de Gerência.
