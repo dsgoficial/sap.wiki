@@ -42,3 +42,36 @@ Na aba `Gerência de projeto` utilizar a função `Desbloquear unidades de traba
 
 Tais unidades de trabalho voltarão a fazer parte da fila de distribuição.
 
+## Pausar atividades em execução
+
+Interrompe a execução da atividade, tornando o registro atual "não finalizado" e criando um novo registro "pausado". 
+
+Pode ser utilizado por exemplo se um operador entrou de férias para não contabilizar o tempo de produção.
+
+Atividades pausadas não serão distribuídas para outros operadores.
+
+## Reiniciar atividades em execução ou pausadas
+
+Torna o registro atual "não finalizado" e cria um novo registro "não iniciado".
+
+Deve ser utilizado para trocar o operador atual de uma atividade.
+
+## Definir atividades prioritárias
+
+Utilizado para definir uma atividade prioritária para um operador.
+
+Utilizar uma view de acompanhamento e selecionar uma unidade de trabalho para pegar o ID da atividade.
+
+## Definir atividades prioritárias de grupo
+
+Utilizado para definir uma atividade prioritária para todos os operadores de um perfil de produção.
+
+Utilizar uma view de acompanhamento e selecionar uma unidade de trabalho para pegar o ID da atividade.
+
+## Redefinir permissões
+
+Executa as regras de permissão novamente para banco de dados com permissão controladas via SAP.
+
+## Revogar permissões
+
+Remove todas as permissões de um determinado banco de dados.
