@@ -1,6 +1,6 @@
-# Criação da Estrutura do Projeto
-
 Antes de iniciar a configuração do projeto é importante ter o plugin [[Ferramentas de Gerência|Uso do plugin Ferramentas de Gerência]]. Nele pode ser utilizada a função `Gerar projeto de acompanhamento` para criar um projeto padrão do QGIS para configuração do SAP.
+
+# Criação da Estrutura do Projeto
 
 O primeiro passo é a criação da estrutura do projeto seguindo os seguintes passos:
 1. Adicionar um novo projeto na camada _projeto_.
