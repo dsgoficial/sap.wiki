@@ -1,5 +1,8 @@
 #  Ferramentas de Gerência
 
+O plugin Ferramentas de Gerência pode ser acessado em [Ferramentas de Gerência](https://github.com/dsgoficial/Ferramentas_Gerencia)
+
+
 Para utilizar o plugin Ferramentas de Gerência é necessário ser um administrador do SAP.
 
 ## Importando usuários do serviço de autenticação
