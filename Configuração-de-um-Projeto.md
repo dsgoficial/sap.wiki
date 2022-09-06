@@ -36,7 +36,7 @@ O perfil de produção pode ser definido utilizando os seguintes passos:
 # Importação dos Usuários
 
 A configuração de usuários pode ser definida utilizando os seguintes passos:
-1. Os usuários não são criados no SAP. Os mesmos devem ser importados do serviço de autenticação a partir do plugin _ferramentas_de_gerencia_. Não há a possibilidade de criar os usuários diretamente no SAP.
+1. Os usuários não são criados no SAP. Os mesmos devem ser importados do serviço de autenticação a partir da função `Importar usuários` do plugin Ferramentas de Gerência. Não há a possibilidade de criar os usuários diretamente no SAP.
 2. Associar os mesmos ao perfil de produção utilizando a camada _perfil_producao_operador_
 3. Após associar ao perfil de produção, é necessário associar os mesmos ao projeto, ordenando a prioridade dos projetos por operador, utilizando a camada _perfil_projeto_operador_.
 4. Opcionalmente pode-se associar o operador a um _perfil_perfil_dificuldade_operador_ que estabelece como a dificuldade de unidade de trabalho afeta a fila de distribução do operador.
