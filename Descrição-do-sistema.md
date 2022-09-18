@@ -309,7 +309,7 @@ Permite definir versões mínimas de plugins para login no SAP.
 
 # Funcionamento da Fila
 
-A distribuição automática de atividades é baseada em uma fila dinâmica que é calculada no momento que o usuário requisita uma nova atividade. Seguindo a ordem de prioridade do perfil_bloco_operador, prioridade do bloco, perfil_producao_etapa, perfil de dificuldade (se for o caso), prioridade de unidade de trabalho.
+A distribuição automática de atividades é baseada em uma fila dinâmica que é calculada no momento que o usuário requisita uma nova atividade. Seguindo a ordem de prioridade do bloco, perfil_producao_etapa, perfil de dificuldade (se for o caso), prioridade de unidade de trabalho.
 
 Caso não tenha nenhuma atividade disponível o plugin Ferramentas_Producao avisará o usuário para entrar em contato com Gerente de Produção.
 

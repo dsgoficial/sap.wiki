@@ -44,10 +44,9 @@ A configuração de usuários pode ser definida utilizando os seguintes passos:
 # Definição da Sequência de Execução (fila)
 
 A fila de execução pode ser definida utilizando os seguintes passos:
-1. Alterar a ordem de prioridade de blocos, por usuários, na camada perfil_bloco_operador.
-2. Alterar a ordem de prioridade dos blocos na camada _bloco_. **Atenção**, alterações de bloco influenciam em todos os usuários.
-3. Alterar a ordem de prioridade das etapas de um perfil de produção na camada _perfil_producao_etapa_.**Atenção**, alterações de etapas influenciam em todos os usuários que tenham o mesmo perfil de produção.
-4. Alterar a ordem de prioridade das unidades de trabalho dentro uma mesma subfase na camada _unidade_trabalho_. **Atenção**, alterações de ordem de unidades de trabalho influenciam em todas as etapas que são asociadas a unidade de trabalho.
+1. Alterar a ordem de prioridade dos blocos na camada _bloco_. **Atenção**, alterações de bloco influenciam em todos os usuários.
+2. Alterar a ordem de prioridade das etapas de um perfil de produção na camada _perfil_producao_etapa_.**Atenção**, alterações de etapas influenciam em todos os usuários que tenham o mesmo perfil de produção.
+3. Alterar a ordem de prioridade das unidades de trabalho dentro uma mesma subfase na camada _unidade_trabalho_. **Atenção**, alterações de ordem de unidades de trabalho influenciam em todas as etapas que são asociadas a unidade de trabalho.
 
 Obs.1: A fila é calculada no momento que o operador demanda nova atividade. Não existe fila pré-determinada para todo o SAP, elas dependem das configurações acima elencadas, e cada operador pode ter uma fila diferente. 
 
