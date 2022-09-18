@@ -38,13 +38,13 @@ O perfil de produção pode ser definido utilizando os seguintes passos:
 A configuração de usuários pode ser definida utilizando os seguintes passos:
 1. Os usuários não são criados no SAP. Os mesmos devem ser importados do serviço de autenticação a partir da função `Importar usuários` do plugin Ferramentas de Gerência. Não há a possibilidade de criar os usuários diretamente no SAP.
 2. Associar os mesmos ao perfil de produção utilizando a camada _perfil_producao_operador_
-3. Após associar ao perfil de produção, é necessário associar os mesmos ao projeto, ordenando a prioridade dos projetos por operador, utilizando a camada _perfil_projeto_operador_.
+3. Após associar ao perfil de produção, é necessário associar os mesmos a um bloco de produ;áo, ordenando a prioridade dos blocos por operador, utilizando a camada _perfil_bloco_operador_.
 4. Opcionalmente pode-se associar o operador a um _perfil_perfil_dificuldade_operador_ que estabelece como a dificuldade de unidade de trabalho afeta a fila de distribução do operador.
 
 # Definição da Sequência de Execução (fila)
 
 A fila de execução pode ser definida utilizando os seguintes passos:
-1. Alterar a ordem de prioridade de projetos, por usuários, na camada perfil_projeto_operador.
+1. Alterar a ordem de prioridade de blocos, por usuários, na camada perfil_bloco_operador.
 2. Alterar a ordem de prioridade dos blocos na camada _bloco_. **Atenção**, alterações de bloco influenciam em todos os usuários.
 3. Alterar a ordem de prioridade das etapas de um perfil de produção na camada _perfil_producao_etapa_.**Atenção**, alterações de etapas influenciam em todos os usuários que tenham o mesmo perfil de produção.
 4. Alterar a ordem de prioridade das unidades de trabalho dentro uma mesma subfase na camada _unidade_trabalho_. **Atenção**, alterações de ordem de unidades de trabalho influenciam em todas as etapas que são asociadas a unidade de trabalho.
