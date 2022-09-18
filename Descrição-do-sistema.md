@@ -173,9 +173,9 @@ Para um perfil de produção deve-se criar quantos perfil_producao_etapa quanto 
 
 Associa um perfil_producao a um operador (_usuario_).
 
-## perfil_projeto_operador
+## perfil_bloco_operador
 
-Associa um projeto a um operador (_usuario_).
+Associa um bloco a um operador (_usuario_). Somente operadores associados podem executar o bloco.
 
 ## perfil_dificuldade_operador
 
@@ -309,7 +309,7 @@ Permite definir versões mínimas de plugins para login no SAP.
 
 # Funcionamento da Fila
 
-A distribuição automática de atividades é baseada em uma fila dinâmica que é calculada no momento que o usuário requisita uma nova atividade. Seguindo a ordem de prioridade do perfil_projeto_operador, prioridade do bloco, perfil_producao_etapa, perfil de dificuldade (se for o caso), prioridade de unidade de trabalho.
+A distribuição automática de atividades é baseada em uma fila dinâmica que é calculada no momento que o usuário requisita uma nova atividade. Seguindo a ordem de prioridade do perfil_bloco_operador, prioridade do bloco, perfil_producao_etapa, perfil de dificuldade (se for o caso), prioridade de unidade de trabalho.
 
 Caso não tenha nenhuma atividade disponível o plugin Ferramentas_Producao avisará o usuário para entrar em contato com Gerente de Produção.
 
