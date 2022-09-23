@@ -75,3 +75,10 @@ Executa as regras de permissão novamente para banco de dados com permissão con
 ## Revogar permissões
 
 Remove todas as permissões de um determinado banco de dados.
+
+## Retornar atividades para etapa anterior
+
+É utilizada em atividades concluídas para tornar elas não iniciadas, e assim serem executadas novamente.
+
+A opção manter usuário faz a atividade ficar pausada para o mesmo usuário que a executou, sendo assim a próxima prioridade do operador.
+
