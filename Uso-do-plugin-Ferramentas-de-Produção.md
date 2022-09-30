@@ -4,6 +4,8 @@ O plugin Ferramentas de Produção pode ser acessado em [Ferramentas de Produç�
 
 O plugin habilita um botão adicional no QGIS, que ao usuário clicar abre a tela do login. Basta o usuário preencher o endereço do serviço do SAP, seu usuário e senha do serviço de autenticação.
 
+**Atentar para utilizar http:// no endereço do SAP**
+
 [[/images/login.PNG|Login]]
 
 # Iniciando uma atividade
