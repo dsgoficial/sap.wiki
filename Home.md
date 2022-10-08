@@ -11,7 +11,6 @@ As vantagens são:
 - Centralização das informações de produção, como data de ínicio, fim e quem realizou uma atividade
 - Acompanhamento gráfico da produção
 - Possibilidade de trabalho em banco de dados geoespaciais contínuo, apresentando somente o subconjunto necessário dos dados para o operador
-- Monitoramento da produção por feição, apontamentos ou canvas (microcontrole da produção)
 - Integração com [Gerenciador do FME](https://github.com/1cgeo/gerenciador_fme)
 - Integração com [DSGTools](https://github.com/dsgoficial/DsgTools)
 
