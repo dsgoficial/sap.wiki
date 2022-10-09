@@ -1,5 +1,7 @@
 O plugin Ferramentas de Produção pode ser acessado em [Ferramentas de Produção](https://github.com/dsgoficial/Ferramentas_Producao)
 
+Para habilitar o download de insumos em ambientes linux, instalar os seguintes pacotes: smbc, python-smbc e python3-smbc.
+
 # Login
 
 O plugin habilita um botão adicional no QGIS, que ao usuário clicar abre a tela do login. Basta o usuário preencher o endereço do serviço do SAP, seu usuário e senha do serviço de autenticação.
@@ -54,6 +56,14 @@ Na aba `Atalhos` o usuário pode verificar os atalhos que o Ferramentas de Produ
 # Menu de classificação
 
 Caso tenham menus de classificação definidos eles podem ser acessados a partir do botão `Carregar menu`. O botão abrirá o menu com a configuração disponível.
+
+# Workflows
+
+Caso tenham workflows definidos eles podem ser acessados a partir de configurar Workflows.
+
+# Grid de revisão
+
+Automatiza o uso do Grid de revisão do DSGTools.
 
 # Finalizando uma atividade
 

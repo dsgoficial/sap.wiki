@@ -59,16 +59,22 @@ Executar o comando `npm run config` para configurar o serviço. Uma série de pe
 
 Executar o comando `npm run start` para iniciar o serviço utilizando PM2.
 
+# Configuração do Projeto
+
+Passo a passo para configurar um projeto em [[Configuração de um Projeto|Configuração de um Projeto]].
+
+Mais informações sobre o sistema em [[Descrição do sistema|Descrição do sistema]].
+
 # Plugin QGIS
 
 ## Ferramentas de Produção
 
-Os operadores deverão utilizar o plugin [Ferramentas de Produção](https://github.com/1cgeo/Ferramentas_Producao) no QGIS para se comunicar com o SAP.
+Os operadores deverão utilizar o plugin [Ferramentas de Produção](https://github.com/dsgoficial/Ferramentas_Producao) no QGIS para se comunicar com o SAP.
 
-Para habilitar o download de insumos em ambientes linux, instalar os seguintes pacotes: smbc, python-smbc e python3-smbc.
-
-O plugin adiciona um botão no QGIS, que ao usuário clicar abre a tela do login. Basta o usuário preencher o endereço do serviço do SAP, seu usuário e senha do Serviço de Autenticação.
+Mais informações em [[Uso do plugin Ferramentas de Produção|Uso do plugin Ferramentas de Produção]].
 
 ## Ferramentas de Gerência
 
-Para configurar o SAP é recomendável o plugin [Ferramentas de Gerência](https://github.com/1cgeo/Ferramentas_Gerencia).
+Para configurar o SAP é recomendável o plugin [Ferramentas de Gerência](https://github.com/dsgoficial/Ferramentas_Gerencia).
+
+Mais informações em [[Uso do plugin Ferramentas de Gerência|Uso do plugin Ferramentas de Gerência]].
