@@ -8,7 +8,7 @@ O serviço do SAP foi testado no NodeJS versão 16.15. Instalar esta versão, ou
 Basta realizar o download do instalador no site https://nodejs.org/en/
 
 Caso haja dúvida se já possui node e o npm instalados, é possível verificar digitando `node -v` e `npm -v` no terminal. 
-Se o node estiver instalado o comando `node -v` irá retornar v<version>, por exemplo "v16.15.1" (Deve ser igual ou superior 16.15). Se o npm estiver instalado o comando `npm -v`  irá retornar apenas <version>, por exemplo "8.11.0".
+Se o node estiver instalado o comando `node -v` irá retornar v<version>, por exemplo "v18.12.1" (Deve ser igual ou superior 18.12.1). Se o npm estiver instalado o comando `npm -v`  irá retornar apenas <version>, por exemplo "8.19.2".
 
 ## Linux
 
