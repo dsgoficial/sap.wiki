@@ -6,6 +6,9 @@ O primeiro passo é a criação da estrutura do projeto seguindo os seguintes pa
 1. Adicionar um novo projeto na camada _projeto_.
 2. Adicionar um novo _lote_ atrelado a _linha_produção_, _projeto_ e _denominador_escala_. Um lote é um conjunto homogêneo de produtos que terão um mesma linha de produção, e *não* deve conter produtos deferentes (mistura dados vetoriais com cartas topográficas ou ou cartas topográficas e cartas ortoimagens, ou ainda escala diferentes).
 3. Criar os _produtos_ associando o _tipo_produto_ e o _lote_. Os produtos são criado com base nos equadramentos SCN ou especiais dos produtos a serem entregues.
+* A camada deve ser de geometria multipolygon
+* Os campos obrigatórios são uuid, denominador_escala
+* Atentar para unicidade do UUID
 4. Criar etapas com base no _tipo_etapa_ associando as subfases existentes utilizando a camada _etapa_. Etapas devem ser ordenadas dentro de uma subfase. Quando houver etapa do tipo _execução_ a mesma deve ser a primeira na ordem da subfase. Quando houve uma etapa do tipo _revisão_ ou _revisão final_ a mesma deve ser conter uma etapa de _correção_ posterior.
 5. Definir restrições entre as etapas criadas. As restrições podem ser entre etapas de uma mesma subfase, ou entre subfases distintas. Atentar para cadastrar etapas que ocorrem primeiro em _etapa_anterior_id_.
 
