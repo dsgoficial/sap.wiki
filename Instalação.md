@@ -30,6 +30,13 @@ Nas distribuições baseadas em CentOS, o repositório para versões 7 e 8 não 
 
 `sudo yum install nodejs`
 
+## Configuração do proxy
+
+Caso se utilize um servidor proxy pode ser necessário configurar as variáveis de proxy:
+
+`SET HTTP_PROXY=http://{user}:{password}@{server}:{port}`
+`SET HTTPS_PROXY=http://{user}:{password}@{server}:{port}`
+
 # Instalação do Serviço do SAP
 
 É necessário que exista um banco de dados PostgreSQL instalado. Não necessariamente precisa ser na mesma máquina que o serviço do SAP, porém deve ser possível ter o acesso via rede. O serviço foi testado nas versões 9.5, 9.6 e 10.6.
