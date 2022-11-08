@@ -35,6 +35,7 @@ Nas distribuições baseadas em CentOS, o repositório para versões 7 e 8 não 
 Caso se utilize um servidor proxy pode ser necessário configurar as variáveis de proxy:
 
 `SET HTTP_PROXY=http://{user}:{password}@{server}:{port}`
+
 `SET HTTPS_PROXY=http://{user}:{password}@{server}:{port}`
 
 # Instalação do Serviço do SAP
