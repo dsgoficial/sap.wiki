@@ -19,6 +19,8 @@ Uma linha de produção é uma sequência de produção específica, com fases e
 
 O SAP possui linhas de produção padrão, mas também podem ser criadas linhas de produção personalizadas.
 
+Exemplos de linha de produção já existentes no SAP: CDGV EDGV 3.0 sem reambulação, Carta Topográfica ET-RDG, CDGV EDGV Ortoimagem 3.0, Carta Ortoimagem, CDGV EDGV 2.1.3 e Carta Topográfica T34-700 
+
 ## lote
 
 Um projeto é composto de vários lotes, onde cada lote utiliza uma única linha de produção. O lote é definido com um conjunto homogêneo de produtos, possuindo assim o mesmo `denominador_escala` e método de produção (materializado pela linha de produção). Lote também possui os atributos `nome`, `nome_abrev` e `descricao`.
