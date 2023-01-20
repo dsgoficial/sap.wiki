@@ -4,8 +4,8 @@ Antes de iniciar a configuração do projeto é importante ter o plugin [[Ferram
 
 O primeiro passo é a criação da estrutura do projeto seguindo os seguintes passos:
 1. Adicionar um novo projeto na camada _projeto_.
-2. Adicionar um novo _lote_ atrelado a _linha_produção_, _projeto_ e _denominador_escala_. Um lote é um conjunto homogêneo de produtos que terão um mesma linha de produção, e *não* deve conter produtos deferentes (mistura dados vetoriais com cartas topográficas ou ou cartas topográficas e cartas ortoimagens, ou ainda escala diferentes).
-3. Criar os _produtos_ associando o _tipo_produto_ e o _lote_. Os produtos são criado com base nos equadramentos SCN ou especiais dos produtos a serem entregues.
+2. Adicionar um novo _lote_ atrelado a _linha_produção_, _projeto_ e _denominador_escala_. Um lote é um conjunto homogêneo de produtos que terão um mesma linha de produção, e *não* deve conter produtos deferentes (misturar dados vetoriais com cartas topográficas ou ou cartas topográficas e cartas ortoimagens, ou ainda escala diferentes).
+3. Criar os _produtos_ associando o _tipo_produto_ e o _lote_. Os produtos são criado com base nos enquadramentos SCN ou especiais dos produtos a serem entregues.
 * A camada deve ser de geometria multipolygon
 * Os campos obrigatórios são uuid, denominador_escala
 * Atentar para unicidade do UUID
@@ -17,11 +17,13 @@ O primeiro passo é a criação da estrutura do projeto seguindo os seguintes pa
 Devem ser criadas as unidades de trabalho e suas atividades seguindo os seguintes passos:
 1. Definir quais serão os blocos a serem utilizados na produção dos dados e cadastrar na camada _bloco_.
 2. Definir banco de dados de produção na camada _dado_producao_, no padrão [IP]:[PORTA]/[NOME_BANCO_DADOS]:. Ex. 10.100.11.101:5432/mapeamento_rj.
-3. Criar as unidades de trabalho na camada _unidade_trabalho_, associando a subfase, lote, bloco, dado de produção e definindo a prioridade de execução entre as unidades de mesma subfase. O campo _observacao_ pode ser prenchido e essa informação será apresentada para o operador quando receber  qualquer etapa/atividade que seja associada aquela _unidade_trabalho_. Em geral a _observacao_ de _unidade_trabalho_ é associada a região do enquadramento da unidade de trabalho. Pode ser utilizada a função `Gera unidades de trabalho` do Ferramentas de Gerência para criar os polígonos de UT.
-4. Para cada unidade de trabalho devem ser definidas quais etapas serão executadas utilizando a camada _atividade_. Ao criar as atividades somente serão preenchidos os campos _etapa_id_, _unidade_trabalho_id_ e _tipo_situacao_id_, deixando os demais null (_usuario_id_, _data_inicio_ e _data_fim_). O campo _observacao_ pode ser prenchido e essa informação será apresentada para o operador quando receber a atividade para trabalho. Em geral a _observacao_ de _atividade_ é mais voltada ao tipo de trabalho que deve ser executado pelo operador.
+3. Criar as unidades de trabalho na camada _unidade_trabalho_, associando a subfase, lote, bloco, dado de produção e definindo a prioridade de execução entre as unidades de mesma subfase. O campo _observacao_ pode ser prenchido e essa informação será apresentada para o operador quando receber  qualquer etapa/atividade que seja associada aquela _unidade_trabalho_. Em geral a _observacao_ de _unidade_trabalho_ é associada a região do enquadramento da unidade de trabalho. Pode ser utilizada a função `Gera unidades de trabalho` do Ferramentas de Gerência para auxiliar a criar os polígonos de UT.
+4. Para cada unidade de trabalho devem ser definidas quais etapas serão executadas utilizando a camada _atividade_. Ao criar as atividades somente serão preenchidos os campos _etapa_id_, _unidade_trabalho_id_ e _tipo_situacao_id_, deixando os demais null (_usuario_id_, _data_inicio_ e _data_fim_). O campo _observacao_ pode ser preenchido e essa informação será apresentada para o operador quando receber a atividade para trabalho. Em geral a _observacao_ de _atividade_ é mais voltada ao tipo de trabalho que deve ser executado pelo operador.
 
-Obs.1: Recomenda-se que as _unidade_trabalho_ não sejam poligonos muito complexos (muitos vértices), para evitar problemas com o filtro espacial que será criadoo ao distribuir a atividade.
-Obs.2: É necessário que haja sobreposição entre as unidades de trabalho dentro de uma mesma subfase, de modo que as unidades de trabalho em execução bloqueiem as unidades de trabalho vizinhas para não serem executadas/revisadas enquanto um operador ainda pode alterar os vetores na região da ligação. As regiões vizinhas só serão distribuidas quando não houver nenhum vizinho sendo executado. Isso ocorre devido a configuração de _pre_requisito_subfase_ conter restrições do tipo "região em execução" da subfase com ela mesma.
+Obs.1: Recomenda-se que as _unidade_trabalho_ não sejam polígonos muito complexos (muitos vértices), para evitar problemas com o filtro espacial que será criado ao distribuir a atividade.
+
+Obs.2: É necessário que haja sobreposição entre as unidades de trabalho dentro de uma mesma subfase, de modo que as unidades de trabalho em execução bloqueiem as unidades de trabalho vizinhas para não serem executadas/revisadas enquanto um operador ainda pode alterar os vetores na região da ligação. As regiões vizinhas só serão distribuídas quando não houver nenhum vizinho sendo executado. Isso ocorre devido a configuração de _pre_requisito_subfase_ conter restrições do tipo "região em execução" da subfase com ela mesma.
+
 # Associação de Insumos
 
 Insumos podem ser associados a unidades de trabalho seguindo os seguintes passos:
@@ -41,15 +43,15 @@ O perfil de produção pode ser definido utilizando os seguintes passos:
 A configuração de usuários pode ser definida utilizando os seguintes passos:
 1. Os usuários não são criados no SAP. Os mesmos devem ser importados do serviço de autenticação a partir da função `Importar usuários` do plugin Ferramentas de Gerência. Não há a possibilidade de criar os usuários diretamente no SAP.
 2. Associar os mesmos ao perfil de produção utilizando a camada _perfil_producao_operador_
-3. Após associar ao perfil de produção, é necessário associar os mesmos a um bloco de produ;áo, ordenando a prioridade dos blocos por operador, utilizando a camada _perfil_bloco_operador_.
-4. Opcionalmente pode-se associar o operador a um _perfil_perfil_dificuldade_operador_ que estabelece como a dificuldade de unidade de trabalho afeta a fila de distribução do operador.
+3. Após associar ao perfil de produção, é necessário associar os mesmos a um bloco de produção, ordenando a prioridade dos blocos por operador, utilizando a camada _perfil_bloco_operador_.
+4. Opcionalmente pode-se associar o operador a um _perfil_perfil_dificuldade_operador_ que estabelece como a dificuldade de unidade de trabalho afeta a fila de distribuição do operador.
 
 # Definição da Sequência de Execução (fila)
 
 A fila de execução pode ser definida utilizando os seguintes passos:
 1. Alterar a ordem de prioridade dos blocos na camada _bloco_. **Atenção**, alterações de bloco influenciam em todos os usuários.
 2. Alterar a ordem de prioridade das etapas de um perfil de produção na camada _perfil_producao_etapa_.**Atenção**, alterações de etapas influenciam em todos os usuários que tenham o mesmo perfil de produção.
-3. Alterar a ordem de prioridade das unidades de trabalho dentro uma mesma subfase na camada _unidade_trabalho_. **Atenção**, alterações de ordem de unidades de trabalho influenciam em todas as etapas que são asociadas a unidade de trabalho.
+3. Alterar a ordem de prioridade das unidades de trabalho dentro uma mesma subfase na camada _unidade_trabalho_. **Atenção**, alterações de ordem de unidades de trabalho influenciam em todas as etapas que são associadas a unidade de trabalho.
 
 Obs.1: A fila é calculada no momento que o operador demanda nova atividade. Não existe fila pré-determinada para todo o SAP, elas dependem das configurações acima elencadas, e cada operador pode ter uma fila diferente. 
 
